@@ -3,7 +3,7 @@
 
     接口名称:/login/getCode
     协议: GET
-    参数: phone（手机号）
+    参数: phone //手机号  必填
     返回: {"code":0,"message":"成功"}
 ***
 
@@ -11,7 +11,10 @@
 
     接口名称:/login
     协议: POST
-    参数：phone 手机号，code 短信验证码，registrationId 设备推送Id
+    参数：
+     phone                //手机号            必填
+     code                 //短信验证码        必填
+     registrationId       //设备推送Id        不必填
     返回: userInfo,token
 ***
 
