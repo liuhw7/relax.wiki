@@ -34,7 +34,7 @@
      "labelId":"社团名称",//String
      "about":"关于社团介绍",//String
      "exp":社团经验,//int
-     "total":社团人数//社团人数       
+     "total":社团人数//int     
     }
 
 
