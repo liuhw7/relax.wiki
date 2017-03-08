@@ -23,5 +23,23 @@
      "labelName":"标签名称","labelId":"标签Id"       
     }
 
+4、获取社团列表信息
+  
+    接口名称:/club/getClubListInfo
+    协议:GET
+    参数:无
+    返回:
+    {
+     "clubId":社团Id,//int 
+     "labelId":"社团名称",//String
+     "about":"关于社团介绍",//String
+     "exp":社团经验,//int
+     "total":社团人数//社团人数       
+    }
+
+
+
+
+
 
     
