@@ -4,6 +4,7 @@
     接口名称:/login/getCode
     协议: GET
     参数: phone（手机号）
+    返回: {"code":0,"message":"成功"}
 ***
 
 2、登录
@@ -12,6 +13,7 @@
     协议: POST
     参数：phone 手机号，code 短信验证码，registrationId 设备推送Id
     返回: userInfo,token
+***
 
 3、获取标签列表
 
@@ -36,6 +38,19 @@
      "exp":社团经验,//int
      "total":社团人数//int     
     }
+
+5、保存新手引导页登录信息
+
+    接口名称:/user/addLoginUserInfo
+    协议:POST
+    参数:
+     userInfo 对应实体字段          不必填
+     label list数组(labelId)       不必填
+     club lsit数组(clubId)         不必填
+     token                         必填
+    返回: {"code":0,"message":"成功"}
+
+    
 
 
 
